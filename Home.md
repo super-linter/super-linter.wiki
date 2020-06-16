@@ -15,7 +15,7 @@ The environment variable: `VALIDATE_ALL_CODEBASE` can be set to help change the 
       # Run Linter against code base #
       ################################
       - name: Lint Code Base
-        uses: docker://admiralawkbar/super-linter:latest
+        uses: docker://github/super-linter@v1.0.0
         env:
           VALIDATE_ALL_CODEBASE: false
 ```
@@ -38,7 +38,7 @@ This information is laid out in the [README - Env Vars](https://github.com/githu
       # Run Linter against code base #
       ################################
       - name: Lint Code Base
-        uses: docker://admiralawkbar/super-linter:latest
+        uses: docker://github/super-linter@v1.0.0
         env:
           VALIDATE_JSON: false
 ```
