@@ -8,3 +8,9 @@ In this version, all `ENV` vars pertaining to the running of linters were defaul
 
 ## Version 2.x
 This is the newest iteration of the codebase. It changes some default logic to allow for running the linters more granularly to allow for future improvements. The main change in this logic was changing the way `ENV` flags are passed to the **GitHub Super-Linter**. In previous versions, all `ENV` flags were defaulted to **true** and you had to specify which linters to specifically disable by setting to **false**. In the new logic, all linters are defaulting to `true` unless you specify any `ENV` variables. At that point, only the specified linter will run for that run of the **GitHub Super-Linter**. This will allow for breaking apart the linter into multiple concurrent runs and streamline the linting process.
+
+### Upgrading from v1.x to v2.x
+- If no env configs option were being used in v1.x, no action needed
+- If env configs options were being used in v1.x, take action below
+  - For all languages in your codebase, you should explicitly set a true or false value for each
+  - EX: codebase with Ansible and Go code: `VALIDATE_ANSIBLE=false`  ➡ `VALIDATE_ANSIBLE=false VALIDATE_GO=true`
