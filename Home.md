@@ -38,7 +38,7 @@ This information is laid out in the [README - Env Vars](https://github.com/githu
       # Run Linter against code base #
       ################################
       - name: Lint Code Base
-        uses: docker://github/super-linter@v1.0.0
+        uses: github/super-linter@v2.0.0
         env:
           VALIDATE_JSON: false
 ```
