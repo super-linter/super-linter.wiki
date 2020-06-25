@@ -47,4 +47,4 @@ This information is laid out in the [README - Env Vars](https://github.com/githu
 
 #### Disable file, block, or line of code
 If you are looking to omit rules on a smaller scale, you can take advantage of the rules files, and inline updates.
-YOu can view the document [Disabling Linters](https://github.com/github/super-linter/blob/master/docs/disabling-linters.md) for a full explanation on how to disable each linter.
+You can view the document [Disabling Linters](https://github.com/github/super-linter/blob/master/docs/disabling-linters.md) for a full explanation on how to disable each linter.
