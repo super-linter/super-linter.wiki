@@ -11,6 +11,10 @@ If you want to propose a *Pull Request* to add **new** language support, you wil
   - `TEMPLATES/<template file for language>`
   - `Dockerfile`
   - `lib/linter.sh`
+  - `lib/buildFileList.sh`
+  - `lib/validation.sh`
+  - `lib/worker.sh`
+    - Only if your code scanning needs additional corner case work
 - Updated test cases
   - `.automation/test/<LANGUGAGE>`
   - `.automation/test/<LANGUAGE>/<good-test-case>`
