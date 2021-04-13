@@ -33,5 +33,6 @@ The release workflow works as follows:
   - `ghcr.io/github/super-linter:v3`
   - `ghcr.io/github/super-linter:${{ env.RELEASE_VERSION }}`
 - At this point, Actions can now create the Release on the **GitHub/Super-linter** repository
-- This in turn makes the actions available to end-users when calling `- uses: github/super-linter`
+- This in turn makes the actions available to end-users when calling:
+  - `uses: github/super-linter`
 - Actions the Closes the Pull-Request, and  updates the **GitHub Deployment**
