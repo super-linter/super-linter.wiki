@@ -26,12 +26,12 @@ The release workflow works as follows:
 - Actions then builds the container image with the updated code that will be deployed
   - This makes sure all versions are in sync for the Pull-Request
 - Actions then pushes the newly created images to:
-  - docker://github/super-linter:latest
-  - docker://github/super-linter:v3
-  - docker://github/super-linter:${{ env.RELEASE_VERSION }}
-  - ghcr.io/github/super-linter:latest
-  - ghcr.io/github/super-linter:v3
-  - ghcr.io/github/super-linter:${{ env.RELEASE_VERSION }}
+  - `docker://github/super-linter:latest`
+  - `docker://github/super-linter:v3`
+  - `docker://github/super-linter:${{ env.RELEASE_VERSION }}`
+  - `ghcr.io/github/super-linter:latest`
+  - `ghcr.io/github/super-linter:v3`
+  - `ghcr.io/github/super-linter:${{ env.RELEASE_VERSION }}`
 - At this point, Actions can now create the Release on the **GitHub/Super-linter** repository
 - This in turn makes the actions available to end-users when calling `- uses: github/super-linter`
 - Actions the Closes the Pull-Request, and  updates the **GitHub Deployment**
