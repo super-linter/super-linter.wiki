@@ -31,7 +31,7 @@ You may find some default rules go against your standards and best practices. If
 
 #### Disable linter entirely
 You can disable the entire linter by passing the environment variable: `VALIDATE_<LANGUAGE>`.
-This information is laid out in the [README - Env Vars](https://github.com/github/super-linter#env-vars)
+This information is laid out in the [README](https://github.com/github/super-linter#environment-variables)
 **Example:**
 ```yml
       ################################
