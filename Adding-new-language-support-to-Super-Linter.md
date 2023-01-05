@@ -1,6 +1,6 @@
-If you want to propose a *Pull Request* to add **new** language support, you will need to meet the following criteria:
-
 ## What the Pull Request should include
+
+If you want to propose a *Pull Request* to add **new** language support, it should include:
 
 - Updated Documentation
   - `README.md`
