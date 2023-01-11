@@ -18,7 +18,7 @@ If you want to propose a *Pull Request* to add **new** language support, it shou
   - `.automation/test/<LANGUGAGE>`
   - `.automation/test/<LANGUAGE>/<good-test-case>`
   - `.automation/test/<LANGUAGE>/<bad-test-case>`
-- Updated the test suite
+- Updated the test suite to check for installed packages and the commands that your new linter needs:
   - `test/inspec/super-linter/controls/super_linter.rb`
 
 All of these changes are needed to allow for the new language to be supported, documented, and tested.
