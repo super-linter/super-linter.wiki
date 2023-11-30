@@ -9,6 +9,7 @@ If you want to propose a *Pull Request* to add **new** language support, it shou
   - `.github/linters/.<lintrc>`
   - `TEMPLATES/<template file for language>`
   - `Dockerfile`
+  - Dependencies in the `dependencies` directory
   - `lib/linter.sh`
   - `lib/buildFileList.sh`
   - `lib/validation.sh`
@@ -22,7 +23,3 @@ If you want to propose a *Pull Request* to add **new** language support, it shou
   - `test/inspec/super-linter/controls/super_linter.rb`
 
 All of these changes are needed to allow for the new language to be supported, documented, and tested.
-
-## Example Pull Request
-
-[Enhancement: Add support for google-java-format](https://github.com/github/super-linter/pull/1969) is a good example of all the changes needed to add new language support.
