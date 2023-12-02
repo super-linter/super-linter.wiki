@@ -1,1 +1,1 @@
-WIP
+- [How to add a new linter to Super-Linter](https://github.com/super-linter/super-linter/wiki/Adding-new-language-support-to-Super-Linter)
